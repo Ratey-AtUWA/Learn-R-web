@@ -11,7 +11,7 @@
 
 <meta name="author" content="Andrew Rate" />
 
-<meta name="date" content="2026-10-03" />
+<meta name="date" content="2026-12-16" />
 
 <title>Prediction intervals in regression</title>
 
@@ -344,7 +344,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Intro
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -359,7 +359,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Plots
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -380,7 +380,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Compare
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -395,7 +395,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Relate
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -415,6 +415,9 @@ $(document).ready(function () {
       <a href="timeseries.html">Time series analysis</a>
     </li>
     <li>
+      <a href="regTS.html">Time series regularisation</a>
+    </li>
+    <li>
       <a href="nonlinear.html">Non-linear regression examples</a>
     </li>
     <li>
@@ -425,7 +428,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Maps
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -452,12 +455,15 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Multi
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
     <li>
       <a href="pca.html">Principal components analysis</a>
+    </li>
+    <li>
+      <a href="ExploreCompositions.html">Imputation and similarity in compositional data</a>
     </li>
     <li>
       <a href="vegan.html">Analysis of species presence-absence data</a>
@@ -473,7 +479,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Util
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -501,7 +507,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Reporting
-
+     
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -548,7 +554,7 @@ $(document).ready(function () {
 <h3 class="subtitle">The importance of R² in linear measurement
 calibration</h3>
 <h4 class="author">Andrew Rate</h4>
-<h4 class="date">2026-10-03</h4>
+<h4 class="date">2026-12-16</h4>
 
 </div>
 
@@ -704,7 +710,7 @@ Click here to show / hide...</span>
 <span id="cb3-98"><a href="#cb3-98" tabindex="-1"></a><span class="fu">arrows</span>(<span class="dv">0</span>,pred0[<span class="dv">40</span>,<span class="dv">2</span>],<span class="dv">0</span>,pred0[<span class="dv">40</span>,<span class="dv">3</span>], <span class="at">col=</span><span class="st">&quot;dimgrey&quot;</span>, <span class="at">length=</span><span class="fl">0.02</span>, <span class="at">angle=</span><span class="dv">20</span>, <span class="at">code=</span><span class="dv">3</span>)</span></code></pre></div>
 </details>
 <div class="figure">
-<img src="prediction-intervals_files/figure-html/unnamed-chunk-1-1.png" alt="Figure 1: Calibration curves for spectrophotometric determination of phosphate with R-squared values of 0.99, 0.999, 0.9995, and 0.9999. Curves are plotted 'reversed', i.e. concentration vs. Absorbance, since this represents the situation for interpolation to find unknown concentrations." width="672" />
+<img src="prediction-intervals_files/figure-html/code-run-hidden-calib-curves-1.png" alt="Figure 1: Calibration curves for spectrophotometric determination of phosphate with R-squared values of 0.99, 0.999, 0.9995, and 0.9999. Curves are plotted 'reversed', i.e. concentration vs. Absorbance, since this represents the situation for interpolation to find unknown concentrations." width="672" />
 <p class="caption">
 Figure 1: Calibration curves for spectrophotometric determination of
 phosphate with R-squared values of 0.99, 0.999, 0.9995, and 0.9999.
@@ -737,7 +743,7 @@ concentrations.
 <span id="cb4-22"><a href="#cb4-22" tabindex="-1"></a>       <span class="fu">c</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">4</span>), <span class="fu">c</span>(pred<span class="fl">.99</span>[<span class="dv">3</span>],pred<span class="fl">.999</span>[<span class="dv">3</span>],pred<span class="fl">.9995</span>[<span class="dv">3</span>],pred<span class="fl">.9999</span>[<span class="dv">3</span>]),</span>
 <span id="cb4-23"><a href="#cb4-23" tabindex="-1"></a>       <span class="at">code=</span><span class="dv">3</span>, <span class="at">angle=</span><span class="dv">90</span>, <span class="at">col=</span><span class="fu">c</span>(<span class="dv">2</span><span class="sc">:</span><span class="dv">5</span>))</span></code></pre></div>
 <div class="figure">
-<img src="prediction-intervals_files/figure-html/unnamed-chunk-2-1.png" alt="Figure 2: Phosphate concentrations predicted from an absorbance value of 0.29 (circle symbols) and their prediction intervals (error bars), based on cabration curves with R-squared values of 0.99, 0.999, 0.9995, and 0.9999." width="480" />
+<img src="prediction-intervals_files/figure-html/unnamed-chunk-1-1.png" alt="Figure 2: Phosphate concentrations predicted from an absorbance value of 0.29 (circle symbols) and their prediction intervals (error bars), based on cabration curves with R-squared values of 0.99, 0.999, 0.9995, and 0.9999." width="480" />
 <p class="caption">
 Figure 2: Phosphate concentrations predicted from an absorbance value of
 0.29 (circle symbols) and their prediction intervals (error bars), based
