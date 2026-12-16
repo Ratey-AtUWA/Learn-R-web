@@ -344,7 +344,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Intro
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -359,7 +359,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Plots
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -380,7 +380,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Compare
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -395,7 +395,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Relate
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -425,7 +425,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Maps
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -452,7 +452,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Multi
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -473,7 +473,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Util
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -501,7 +501,7 @@ $(document).ready(function () {
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
     Reporting
-     
+
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
@@ -702,6 +702,7 @@ Click here to show / hide...</span>
 <span id="cb3-96"><a href="#cb3-96" tabindex="-1"></a><span class="fu">lines</span>(<span class="fu">c</span>(<span class="fu">par</span>(<span class="st">&quot;usr&quot;</span>)[<span class="dv">1</span>],newAbs[<span class="dv">40</span>,<span class="dv">1</span>]), <span class="fu">rep</span>(pred0[<span class="dv">40</span>,<span class="dv">3</span>],<span class="dv">2</span>), <span class="at">lty=</span><span class="dv">3</span>, <span class="at">col=</span><span class="st">&quot;dimgrey&quot;</span>)</span>
 <span id="cb3-97"><a href="#cb3-97" tabindex="-1"></a><span class="fu">lines</span>(<span class="fu">c</span>(<span class="fu">par</span>(<span class="st">&quot;usr&quot;</span>)[<span class="dv">1</span>],newAbs[<span class="dv">40</span>,<span class="dv">1</span>]), <span class="fu">rep</span>(pred0[<span class="dv">40</span>,<span class="dv">2</span>],<span class="dv">2</span>), <span class="at">lty=</span><span class="dv">3</span>, <span class="at">col=</span><span class="st">&quot;dimgrey&quot;</span>)</span>
 <span id="cb3-98"><a href="#cb3-98" tabindex="-1"></a><span class="fu">arrows</span>(<span class="dv">0</span>,pred0[<span class="dv">40</span>,<span class="dv">2</span>],<span class="dv">0</span>,pred0[<span class="dv">40</span>,<span class="dv">3</span>], <span class="at">col=</span><span class="st">&quot;dimgrey&quot;</span>, <span class="at">length=</span><span class="fl">0.02</span>, <span class="at">angle=</span><span class="dv">20</span>, <span class="at">code=</span><span class="dv">3</span>)</span></code></pre></div>
+</details>
 <div class="figure">
 <img src="prediction-intervals_files/figure-html/unnamed-chunk-1-1.png" alt="Figure 1: Calibration curves for spectrophotometric determination of phosphate with R-squared values of 0.99, 0.999, 0.9995, and 0.9999. Curves are plotted 'reversed', i.e. concentration vs. Absorbance, since this represents the situation for interpolation to find unknown concentrations." width="672" />
 <p class="caption">
@@ -712,7 +713,6 @@ this represents the situation for interpolation to find unknown
 concentrations.
 </p>
 </div>
-</details>
 <div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a>newAbs <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">Abs.99=</span><span class="fl">0.29</span>,<span class="at">Abs.9990=</span><span class="fl">0.29</span>,</span>
 <span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a>                     <span class="at">Abs.9995=</span><span class="fl">0.29</span>,<span class="at">Abs.9999=</span><span class="fl">0.29</span>)</span>
 <span id="cb4-3"><a href="#cb4-3" tabindex="-1"></a></span>
