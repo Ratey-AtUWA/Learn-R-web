@@ -1179,7 +1179,7 @@ will have seen before for pairwise mean comparisons and so on.</p>
 <span id="cb28-2"><a href="#cb28-2" tabindex="-1"></a>pw0<span class="sc">$</span>p_holm <span class="ot">&lt;-</span> <span class="fu">p.adjust</span>(pw0<span class="sc">$</span>p_raw, <span class="st">&quot;holm&quot;</span>)</span>
 <span id="cb28-3"><a href="#cb28-3" tabindex="-1"></a></span>
 <span id="cb28-4"><a href="#cb28-4" tabindex="-1"></a><span class="co"># format into conventional pairwise p-value matrix</span></span>
-<span id="cb28-5"><a href="#cb28-5" tabindex="-1"></a>grps <span class="ot">&lt;-</span> <span class="fu">sort</span>(<span class="fu">unique</span>(<span class="fu">c</span>(pw0<span class="sc">$</span>group1, pw0<span class="sc">$</span>group2))) <span class="co"># also = levels(eDNA2022$Zone)</span></span>
+<span id="cb28-5"><a href="#cb28-5" tabindex="-1"></a>grps <span class="ot">&lt;-</span> <span class="fu">levels</span>(eDNA2022$Zone) </span>
 <span id="cb28-6"><a href="#cb28-6" tabindex="-1"></a></span>
 <span id="cb28-7"><a href="#cb28-7" tabindex="-1"></a>pmat <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="cn">NA</span>, <span class="at">nrow =</span> <span class="fu">length</span>(grps), <span class="at">ncol =</span> <span class="fu">length</span>(grps),</span>
 <span id="cb28-8"><a href="#cb28-8" tabindex="-1"></a>               <span class="at">dimnames =</span> <span class="fu">list</span>(grps, grps))</span>
